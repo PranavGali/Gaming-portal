@@ -96,3 +96,4 @@ More details are in [deployment/README.md](deployment/README.md).
 
 The backend seeds sample users, games, scores, leaderboard entries, and achievements on startup. Use the `supabase` Spring profile with your Supabase database credentials for cloud runs.
 "# Gaming-portal" 
+"# nexus-gaming-portal" 
